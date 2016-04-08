@@ -15,6 +15,7 @@ DataLoader(생성자)
 생성자는 String과 Function타입의 변수를 하나씩 받아옵니다.  
 Stirng은 _libName, Function은 _completeFunc이 됩니다.  
 또한 객체가 생성되면 _dataStack을 초기화 해주고 pushStack함수가 실행됩니다.  
+  
 ---  
 pushStack  
 이미지를 차례로 로드하기 위한 함수입니다.  
@@ -22,10 +23,12 @@ pushStack
 폴더내부의 이미지 숫자만큼 반복문을 실행하게 됩니다.  
 반복문은 loader의 생성 및 load실행으로 이루어져있습니다.  
 AssetManager의 enqueue함수를 참고하여 만들었습니다.  
+  
 ---  
 getName  
 이미지의 URL주소를 넘겨받아 해당 이미지의 이름을 구하기위한 함수입니다.  
 이미지 URL에서 앞부분의 _libName과 겹치는 부분을 제거해주어 이름을 구하게 됩니다.  
+  
 ---  
 onCompleteLoad  
 pushStack함수에서 반복문 내부에서 생성된 loader가 load를 완료했을 경우 호출될 함수입니다.  
