@@ -11,7 +11,7 @@ _assetLength = 폴더내부의 이미지의 개수
 _assetCounter = 로드된 이미지의 개수  
   
 ## 함수  
-DataLoader(생성자)  
+### DataLoader(생성자)  
 생성자는 String과 Function타입의 변수를 하나씩 받아옵니다.  
 Stirng은 _libName, Function은 _completeFunc이 됩니다.  
 또한 객체가 생성되면 _dataStack을 초기화 해주고 pushStack함수가 실행됩니다.  
