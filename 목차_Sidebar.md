@@ -8,3 +8,5 @@
 ### [DataLoader](https://github.com/stzjimin/Jimin_03/wiki/DataLoader)   
 ### [PackedData](https://github.com/stzjimin/Jimin_03/wiki/PackedData)   
 ### [Packer](https://github.com/stzjimin/Jimin_03/wiki/Packer)  
+### [Encoder](https://github.com/stzjimin/Jimin_03/wiki/Encoder)  
+
