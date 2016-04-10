@@ -6,3 +6,4 @@
 ## 클래스 목록
 ### [BitmapImage](https://github.com/stzjimin/Jimin_03/wiki/BitmapImage)  
 ### [DataLoader](https://github.com/stzjimin/Jimin_03/wiki/DataLoader)
+### [PackedData](https://github.com/stzjimin/Jimin_03/wiki/PackedData)
