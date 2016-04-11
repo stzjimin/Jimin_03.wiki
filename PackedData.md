@@ -12,4 +12,5 @@ _packedBitmapHeight = 합쳐진 이미지의 높이
 ### PackedData(생성자)  
 PacekdData의 생성자 생성될 경우 합쳐지는 이미지가 가질수 있는 길이와 높이의 최대값을 받아옵니다.  
 받아온 최다값으로 _packedBitmapData를 생성하여 밑바탕이 될 비트맵데이터를 생성합니다.  
-(지금 생각해보니 생성자에서 _packedImageQueue를 생성할 필요는 없는 것 같습니다.)  
+다시 생각해보니 _packedImageQueue도 생성자에서 초기화를 해줘야 합니다.!!  
+후에 참조된 곳에서 push를 사용하여 삽입을 하기때문에 생성자에서 초기화가 필요합니다.  
