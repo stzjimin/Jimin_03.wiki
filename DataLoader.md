@@ -31,3 +31,8 @@ AssetManager의 enqueue함수를 참고하여 만들었습니다.
 pushStack함수에서 반복문 내부에서 생성된 loader가 load를 완료했을 경우 호출될 함수입니다.  
 즉 이미지 하나를 로드하는데 성공할 때마다 호출이되며 이를 통해 _assetCounter를 증가시켜  
 _assetCounter가 _assetLength이상이 되면 _completeFunc을 실행시켜줍니다.  
+  
+### uncaughtError  
+pushStack함수에서 반복문 내부에서 생성된 loader가 load를 실패했을 경우 호출될 함수입니다.  
+load가 실패된 경우는 해당 파일이 이미지파일이 아닌경우라 볼 수 있으며 이 경우 _assetCounter는 증가시켜주지만  
+추가적인 행동은 하지 않습니다.  
