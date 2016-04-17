@@ -6,8 +6,14 @@ binaryReg = 2진수가 2의 제곱수인지 아닌지 판단하기위해 쓰일 
 fileReg = 파일의 이름에서 확장자를 제거할 때 사용될 정규식  
   
 ## 함수  
-### startEncode  
-[PackedData](https://github.com/stzjimin/Jimin_03/wiki/PackedData)의 Vector배열을 받아와서 구성요소 하나당  png파일과 xml파일을 하나씩 생성합니다.  
+### initEncoder  
+인자로 문자열 하나(libName)를 받아오게되며 해당 문자열로 _localPath를 구성해서 default저장경로를 설정해줍니다.  
+  
+### setEncodeDirectory  
+인자로 문자열 하나(path)를 받아오게 되며 해당 문자열로 _localPath를 구성해서 저장경로를 변경해줍니다.   
+  
+### encodeFromData  
+[PackedData](https://github.com/stzjimin/Jimin_03/wiki/PackedData)를 하나 받아와서 png파일과 xml파일을 하나씩 생성합니다.  
 png파일은 [PackedData](https://github.com/stzjimin/Jimin_03/wiki/PackedData)의 _packedBitmapData를 이용하며  
 xml파일은 _imageQueue를 이용합니다.  
 png파일의 생성은 getPngEncode함수를 사용하고 xml파일의 생성은 getXmlEncode함수를 사용합니다.  
